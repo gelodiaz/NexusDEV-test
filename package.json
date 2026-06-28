@@ -1,0 +1,47 @@
+{
+  "name": "nexusdev",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "concurrently \"vite\" \"wait-on tcp:5173 && electron .\"",
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.2",
+    "@google/generative-ai": "^0.24.1",
+    "@monaco-editor/react": "^4.7.0",
+    "@vscode/codicons": "^0.0.45",
+    "ai": "^7.0.4",
+    "cheerio": "^1.2.0",
+    "electron-is-dev": "^3.0.1",
+    "fastify": "^5.8.5",
+    "lucide-react": "^1.21.0",
+    "mammoth": "^1.12.0",
+    "monaco-editor": "^0.55.1",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-markdown": "^10.1.0",
+    "react-resizable-panels": "^4.11.2",
+    "react-syntax-highlighter": "^16.1.1",
+    "remark-gfm": "^4.0.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "concurrently": "^10.0.3",
+    "cross-env": "^10.1.0",
+    "electron": "^42.5.0",
+    "electron-builder": "^26.15.3",
+    "oxlint": "^1.69.0",
+    "vite": "^8.1.0",
+    "wait-on": "^9.0.10"
+  }
+}

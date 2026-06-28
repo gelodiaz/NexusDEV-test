@@ -1,0 +1,117 @@
+
+
+@import url('@vscode/codicons/dist/codicon.css');
+
+:root, .theme-aldebaran {
+  --bg-primary: #171513;      /* Deep warm dark (bronzier) */
+  --bg-secondary: #1d1a18;    /* Slightly lighter for panels */
+  --bg-tertiary: #27231f;     /* Hover states */
+  --text-primary: #e8e2d9;    
+  --text-secondary: #8c857b;
+  --accent-color: #ffc107;    /* Powerful Golden Amber (Very vibrant and punchy) */
+  --accent-glow: 0 0 15px rgba(255, 193, 7, 0.5); 
+  --border-color: #2e2a25;
+  --header-bg: rgba(229, 192, 92, 0.08); /* Gold tinted background */
+  --font-main: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+.theme-fenix {
+  --bg-primary: #120e0d;      /* Charred dark */
+  --bg-secondary: #1a1311;    /* Slightly lighter */
+  --bg-tertiary: #261917;     
+  --text-primary: #ffece5;    
+  --text-secondary: #9c8480;
+  --accent-color: #ff4500;    /* Lava Orange/Red */
+  --accent-glow: 0 0 12px rgba(255, 69, 0, 0.6), 0 0 25px rgba(255, 87, 34, 0.4); /* Fiery double glow */
+  --border-color: #331e1a;
+  --header-bg: rgba(255, 69, 0, 0.08); /* Lava tinted background */
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.theme-antigravity {
+  --bg-primary: #021015;      /* Much darker, almost black deep blue */
+  --bg-secondary: #03141a;    /* Panels background */
+  --bg-tertiary: #04242e;     /* Hover states */
+  --text-primary: #e1e7ec;    
+  --text-secondary: #6e868a;
+  --accent-color: #31948e;    /* Subtler teal accent */
+  --accent-glow: 0 0 10px rgba(49, 148, 142, 0.3);
+  --border-color: #052a36;
+  --header-bg: rgba(49, 148, 142, 0.04);
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.resize-handle {
+  width: 4px;
+  background-color: var(--border-color);
+  transition: background-color 0.2s;
+}
+.resize-handle:hover, .resize-handle[data-resize-handle-state="drag"] {
+  background-color: var(--accent-color);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 14px;
+  font-weight: 400;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  height: 100vh;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Layout Utilities */
+.flex { display: flex; }
+.flex-col { display: flex; flex-direction: column; }
+.flex-1 { flex: 1; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+
+/* Toast animation */
+@keyframes slideInToast {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
